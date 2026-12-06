@@ -2,7 +2,7 @@
 
 **Lua Developer · FiveM Developer · McPlugin Developer **
 
-Welcome to my portfolio ;).
+Welcome to my portfolio ;)
 
 I'm Sepehr, a developer focused on FiveM server development, custom Lua resources, gameplay systems, and server-side optimization.
 
